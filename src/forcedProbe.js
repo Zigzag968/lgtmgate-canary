@@ -5,3 +5,4 @@ function forcedProbe(value) {
 }
 
 module.exports = { forcedProbe }
+// DEBT(#88): trial marker of a declared exception
