@@ -1,0 +1,38 @@
+{
+  "ghProject": {},
+  "baseBranch": "chore/canary-b-fresh-beta94",
+  "branchPrefix": "feat/",
+  "worktreeRoot": "/Volumes/SSD/Dev/Worktrees/lgtmgate-canary",
+  "commands": {
+    "build": "npm run build",
+    "test": "npm test",
+    "format": "npm run format"
+  },
+  "ciChecks": [
+    "test"
+  ],
+  "regressionGuard": {
+    "testGlob": "test/*.test.js",
+    "testFnPattern": "test(",
+    "baselineCmd": ""
+  },
+  "provision": {
+    "extraLinks": []
+  },
+  "preflight": {
+    "canonicalStringBan": [],
+    "envSymlink": "ignore"
+  },
+  "agentContext": {
+    "*": ["docs/canary-style.md"]
+  },
+  "planAudit": false,
+  "planFreshness": "advisory",
+  "issueStatus": false,
+  "stack": "Node 22 (stdlib only, node:test, CommonJS)",
+  "specifics": {
+    "acceptOversize": {}
+  },
+  "projectSpecifics": ".claude/lgtmgate",
+  "minPluginVersion": "1.7.0-beta.94"
+}
