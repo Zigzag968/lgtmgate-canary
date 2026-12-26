@@ -33,7 +33,9 @@
   "stack": "Node 22 (stdlib only, node:test, CommonJS)",
   "projectSpecifics": ".claude/lgtmgate",
   "agentContext": {
-    "*": []
+    "*": [
+      "docs/canary-style.md"
+    ]
   },
   "specifics": {
     "acceptOversize": {}
