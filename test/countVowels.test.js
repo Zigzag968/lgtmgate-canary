@@ -12,6 +12,10 @@ test('counts vowels in a simple word', () => {
   assert.equal(countVowels('Hello'), 2);
 });
 
+test('counts the three vowels of banana', () => {
+  assert.equal(countVowels('banana'), 3);
+});
+
 test('returns 0 when there are no vowels', () => {
   assert.equal(countVowels('RHYTHM'), 0);
   assert.equal(countVowels('xyz'), 0);
